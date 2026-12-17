@@ -1,16 +1,16 @@
 {
-    "version": "5.63.1",
+    "version": "5.63.2",
     "description": "nebguard command-line tool",
     "homepage": "https://github.com/nebinfra/nebguard-dist",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.63.1/nebguard_5.63.1_windows_amd64.zip",
-            "hash": "d8ee688a31a61b7299eae891c78927165e488613b1961d13065860b1c4828ea7"
+            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.63.2/nebguard_5.63.2_windows_amd64.zip",
+            "hash": "091b872481c637dd785484fdbbcb265fb7872931795283de8b8357f1563d3813"
         },
         "arm64": {
-            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.63.1/nebguard_5.63.1_windows_arm64.zip",
-            "hash": "576640ec0746634cf15301cc295d7265a3e0294b9d5a941e7412e1ec2a1d07f6"
+            "url": "https://github.com/nebinfra/nebguard-dist/releases/download/v5.63.2/nebguard_5.63.2_windows_arm64.zip",
+            "hash": "a0e6a6701e7425f13931462f315c5b8d1340ec44185f67b24144d06e1b21e881"
         }
     },
     "bin": "nebguard.exe",
